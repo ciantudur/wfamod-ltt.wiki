@@ -7,7 +7,7 @@
 
 
 <p align="center"><strong>
-Welcome to the WFAMOD-LTT Wiki!</strong></p>
+Welcome to the WFAMOD-LTT Wiki</strong></p>
 
   <p align="center">
     A microsimulation model to forecast Land Transaction Tax revenue in Wales.
