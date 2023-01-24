@@ -16,8 +16,4 @@ Welcome to the WFAMOD-LTT Wiki!</strong></p>
 
 
 ***
-This Wiki is currently under construction.
-
-You can find an overview of the project and milestones in [`README.md`](https://github.com/ciantudur/wfamod-ltt/blob/main/README.md).
-
-The model is made available under the permissive MIT license. Full details can be found in [`LICENSE`](https://github.com/ciantudur/wfamod-ltt/blob/main/LICENSE). 
+**This project is no longer actively maintained on this repository.**
